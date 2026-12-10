@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="QWitI_VIwECOXx9Dk8bjWw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="mamatjanlab.com/stroke_form" DesignTimeRectangle="973, 967, 457, 52" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl id='cholestrol' tag='INPUT' type='text' class='form-control' placeholder='Enter your cholesterol level' aaname='                                 Cholesterol                             ' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="644ebebb-5e29-4af9-a1bc-9c3d1179b559" IsResponsive="True" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Stroke Upload' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="973, 933, 91, 26" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='                                 Cholesterol                             ' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' tag='LABEL' type='' class='form-label' matching:class='fuzzy' fuzzylevel:class='0.0' data-bs-original-title='Total cholesterol: less than 170 mg/dL&amp;lt;br&amp;gt;Non-HDL cholesterol: less than 120 mg/dL&amp;lt;br&amp;gt;LDL cholesterol: less than 100 mg/dL&amp;lt;br&amp;gt;HDL cholesterol: more than 45 mg/dL' check:innerText='Cholesterol' /&gt;" Guid="d611cd92-afc7-4f08-86e8-ad8536a0caa1" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="25605cc0d9b915fff59d61dd7b2c452c.jpg" xmlns="">03DYeLSXsSEO4IgALAWqhrw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Click 'Login'",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "JloKAAgqR0CwepSgW43Zgw",
+  "Reference": "mSNgj_GecEu9zh6FUuGNlQ/JloKAAgqR0CwepSgW43Zgw",
+  "ParentRef": "mSNgj_GecEu9zh6FUuGNlQ/52NvQzPP4ECX2mi-83rISw",
+  "Created": "2026-12-08T23:45:26.3435896Z",
+  "Updated": "2026-12-08T23:45:26.3435896Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

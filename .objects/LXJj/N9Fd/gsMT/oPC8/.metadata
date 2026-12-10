@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Click 'Sign Up'",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "oPC8W0OPp0qVqLBETFAZLA",
+  "Reference": "mSNgj_GecEu9zh6FUuGNlQ/oPC8W0OPp0qVqLBETFAZLA",
+  "ParentRef": "mSNgj_GecEu9zh6FUuGNlQ/gsMTogIVJUiaq06_MbexOw",
+  "Created": "2026-12-09T00:16:50.8106024Z",
+  "Updated": "2026-12-09T00:16:50.8106024Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

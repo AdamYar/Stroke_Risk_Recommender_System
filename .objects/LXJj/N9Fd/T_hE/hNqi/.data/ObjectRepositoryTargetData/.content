@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="1lbw0eTPgk-1GQScA6dkPw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="mamatjanlab.com/stroke_register" DesignTimeRectangle="784, 589, 407, 64" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='id_username' tag='INPUT' /&gt;" Guid="0f170774-040b-4878-89d4-2a708e2f22f3" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Stroke Register Page' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="f3ecf233be10bc1c7a1310f8231eb148.jpg" xmlns="">0qAjSRfD4ZEGEnVLrMdgzlg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

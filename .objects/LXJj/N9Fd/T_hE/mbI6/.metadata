@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Stroke Risk Recommender…",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "mbI6KIoEckmrIhbnJOJ3vw",
+  "Reference": "mSNgj_GecEu9zh6FUuGNlQ/mbI6KIoEckmrIhbnJOJ3vw",
+  "ParentRef": "mSNgj_GecEu9zh6FUuGNlQ/T_hElVQETU2Z2LF2ruXJMw",
+  "Created": "2026-12-09T22:46:08.9260803Z",
+  "Updated": "2026-12-09T22:46:08.9260803Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "Name": "Stroke_Risk_Recommender",
+  "ProjectType": "Process",
+  "Description": "This process is designed to automate the Stroke Risk Recommender System.",
+  "MainFile": "Main.xaml"
+}

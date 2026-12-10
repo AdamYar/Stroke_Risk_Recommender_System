@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="YFXzUVOFmUaJtBehd9xtSQ" Reference="mSNgj_GecEu9zh6FUuGNlQ/e-aERzD3Jk2sm0Tli5eJLg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="mamatjanlab.com/stroke_form" DesignTimeRectangle="541, 493, 408, 52" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzyAccuracy="0.89" FuzzySelectorArgument="&lt;webctrl id='PID' matching:id='fuzzy' fuzzylevel:id='0.0' tag='INPUT' type='text' class='form-control' matching:class='fuzzy' fuzzylevel:class='0.0' placeholder='Enter your name' aaname='Patient Name' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="007a3ae4-6242-42e6-b3b1-d7d8c36774ac" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Stroke Upload' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="492, 493, 50, 52" ElementType="Container" FullSelectorArgument="&lt;webctrl class='input-group-text' tag='SPAN' /&gt;" Guid="a8acd810-6ff1-4482-a90b-b230f4436f87" SearchSteps="Selector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="88b441ce2cb4b07be1cbe8ec817435ce.jpg" xmlns="">0EvlFLID56UKxx8VroJSWyA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

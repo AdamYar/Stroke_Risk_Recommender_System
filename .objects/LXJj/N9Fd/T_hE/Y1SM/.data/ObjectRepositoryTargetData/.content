@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="GBqQkGqGwUit44FqPikZUA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="mamatjanlab.com/stroke" DesignTimeRectangle="0, 0, 578, 513" ElementType="Container" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd cls='Intermediate D3D Window' aastate='unavailable, focusable' /&gt;" Guid="d2f7fdef-f26f-4832-9d69-2bf47159b07d" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='Chrome_WidgetWin_1' title='Save password?' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="26f3361ca099d058a43c9a1d5a802af8.jpg" xmlns="">0T52xlLb9SEioj_JlnBHeOQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">CheckState</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="VPHjwcHelUaua2Fa0dwyGA" Reference="mSNgj_GecEu9zh6FUuGNlQ/gz1FWY_yJkCnckpdgSSK0w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="mamatjanlab.com/stroke_form" DesignTimeRectangle="851, 804, 220, 56" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='BUTTON' aaname='                             Generate                         ' innertext='                             Generate                         ' type='submit' /&gt;" Guid="6594c532-37b5-4c29-a7e2-66162c641cdf" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Stroke Upload' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="4aac7932598fe6037b3c0da1f332977b.jpg" xmlns="">0Rezoc0c33kqfge0VGzCNFw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

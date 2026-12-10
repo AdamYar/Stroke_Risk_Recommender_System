@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="DlATVUjfdUynyW7NoBjyXA" Reference="mSNgj_GecEu9zh6FUuGNlQ/EJIM2djTtkGPR0e-4nGung" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="mamatjanlab.com/stroke_form" DesignTimeRectangle="492, 599, 457, 52" ElementType="DropDown" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl id='gender' tag='SELECT' type='' class='form-select' aaname='Gender' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="d2b583ba-4684-42ed-856c-a74ee8e0f60b" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Stroke Upload' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="492, 565, 58, 26" ElementType="Text" FuzzyAccuracy="0.69" FuzzySelectorArgument="&lt;webctrl aaname='Gender' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' tag='LABEL' type='' class='form-label' matching:class='fuzzy' fuzzylevel:class='0.0' for='gender' innertext='Gender' check:innerText='Gender' /&gt;" Guid="1e9dbf72-1097-49b9-82a5-e91014a6fb45" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="534aeb8cffc586cebf9358c85320b757.jpg" xmlns="">0IrnnWi7cD0Sc-w2XWD2FPA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

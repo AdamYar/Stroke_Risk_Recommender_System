@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="XCQJLmhRTECpLfAiJeJT6w" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="mamatjanlab.com/stroke_form" DesignTimeRectangle="539, 730, 410, 52" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl id='systolic' tag='INPUT' type='text' class='form-control' placeholder='Enter your systolic blood pressure' aaname='                                 Systolic BP                             ' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="df565631-78bb-42fa-9997-b97a48ef51c0" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Stroke Upload' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="492, 696, 88, 26" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='                                 Systolic BP                             ' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' tag='LABEL' type='' class='form-label' matching:class='fuzzy' fuzzylevel:class='0.0' innertext='                                 Systolic BP                             ' check:innerText='Systolic BP' /&gt;" Guid="f1fcb0e5-cf61-4914-b468-dad262d6a968" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="540ab036d28730817488bc5cac9fccd6.jpg" xmlns="">0bDzF8QTnykK7CJTUS6bLKw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

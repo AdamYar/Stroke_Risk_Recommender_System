@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Glucose",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "6KsgOA2tOEaEmAq4zWbpWw",
+  "Reference": "mSNgj_GecEu9zh6FUuGNlQ/6KsgOA2tOEaEmAq4zWbpWw",
+  "ParentRef": "mSNgj_GecEu9zh6FUuGNlQ/T_hElVQETU2Z2LF2ruXJMw",
+  "Created": "2026-12-09T19:10:17.1749062Z",
+  "Updated": "2026-12-09T19:10:17.1749062Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

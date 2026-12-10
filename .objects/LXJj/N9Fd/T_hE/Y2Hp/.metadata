@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Register Account",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "Y2HpqPFOeU2A59rAxgEBuw",
+  "Reference": "mSNgj_GecEu9zh6FUuGNlQ/Y2HpqPFOeU2A59rAxgEBuw",
+  "ParentRef": "mSNgj_GecEu9zh6FUuGNlQ/T_hElVQETU2Z2LF2ruXJMw",
+  "Created": "2026-12-09T00:54:05.8831325Z",
+  "Updated": "2026-12-09T00:54:05.8831325Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

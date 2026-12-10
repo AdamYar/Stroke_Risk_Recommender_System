@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="0i5p4yKE1EaHWk1rA95EVA" Reference="mSNgj_GecEu9zh6FUuGNlQ/SzmeKmI0FEqrZTRqVKdO7Q" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:p="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="mamatjanlab.com/stroke_login" DesignTimeRectangle="753, 868, 413, 66" ElementType="Text" ElementVisibilityArgument="Interactive" Guid="2b2345e0-3aa9-4fea-9caf-9189661c4439" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Stroke Login' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.FullSelectorArgument>
+        <p:InArgument x:TypeArguments="x:String">
+          <p:CSharpValue x:TypeArguments="x:String">string.Format("&lt;webctrl class='login-message' tag='P' innertext='Account was created for {0}' aaname='Account was created for {0}' /&gt;", UserName)</p:CSharpValue>
+        </p:InArgument>
+      </TargetAnchorable.FullSelectorArgument>
+      <imageRef attrName="InformativeScreenshot" originalValue="f2dae4a865132dd11d286f65ba6f8d23.jpg" xmlns="">0Uu9PRu8nM0Gec_S7AAxmYg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+    <scg:List x:TypeArguments="ObjectRepositoryVariableData" x:Key="Variables" Capacity="1">
+      <ObjectRepositoryVariableData DefaultValue="AdamYar" Name="UserName" />
+    </scg:List>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

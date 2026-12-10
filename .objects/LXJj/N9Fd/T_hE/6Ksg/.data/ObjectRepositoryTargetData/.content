@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="k0dTZ2nsqkKu9J1GnH_Bsg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="mamatjanlab.com/stroke_form" DesignTimeRectangle="492, 836, 457, 52" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl id='glucose' tag='INPUT' type='text' class='form-control' placeholder='Enter your glucose level' aaname='                                 Glucose                             ' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="b833275d-d706-449b-97f8-604037bb0122" IsResponsive="True" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Stroke Upload' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="492, 802, 64, 26" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='                                 Glucose                             ' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' tag='LABEL' type='' class='form-label' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Glucose' /&gt;" Guid="c3f3ce9b-3487-438a-be69-0c861657d60e" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="e2c4c75b1107602fa55b263a5618874e.jpg" xmlns="">0n5T2W3ns1kmv3jGAYPd4Bw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

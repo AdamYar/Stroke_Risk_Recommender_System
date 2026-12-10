@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="8eLzp9m0tk-13oVaB0ZvlA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="mamatjanlab.com/stroke_form" DesignTimeRectangle="973, 599, 457, 52" ElementType="DropDown" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl id='mrs' tag='SELECT' type='' class='form-select' aaname='                                 MRS                             ' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="fd91136f-7962-4dc2-823e-8b8d666027b0" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Stroke Upload' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="973, 565, 36, 26" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='                                 MRS                             ' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' tag='LABEL' type='' class='form-label' matching:class='fuzzy' fuzzylevel:class='0.0' visibleinnertext='MRS' check:innerText='MRS' /&gt;" Guid="646abc29-c4f8-493c-bd52-4140c8fc1b18" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="0e3c5f9b4d6516ed51643652a3b0235f.jpg" xmlns="">0a2Ax4XhF5kqUpFwJzLzQ2w</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">SelectItem</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

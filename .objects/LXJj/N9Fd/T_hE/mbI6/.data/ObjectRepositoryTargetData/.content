@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="XB2Ou88hHkWPZLGzRlWyXw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="mamatjanlab.com/stroke_result" DesignTimeRectangle="244, 120, 398, 48" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Stroke Risk Recommender System' tag='A' innertext='Stroke Risk Recommender System' /&gt;" Guid="84f77090-cb9d-41d7-8cf0-7dabb8a081c4" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Stroke Result' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="68a10df623053f677ce1fa43ec58d14b.jpg" xmlns="">0YkwvS3gTmUOKxbx3N8XBBg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="wi0-ocNNt0yNGQmCeYJbuQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="mamatjanlab.com/stroke" DesignTimeRectangle="1739, 115, 142, 58" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aria-role='button' class='btn' tag='A' /&gt;" Guid="bd9b04b7-ee2e-4c07-91cf-9204dd8a741f" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Stroke Home Page' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="0eb242ae859245fc2263074cf9f1d3d8.jpg" xmlns="">0_t-QIss4E06gQ2lmnhNSyQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

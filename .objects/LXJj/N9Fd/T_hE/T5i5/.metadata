@@ -1,0 +1,14 @@
+﻿{
+  "Name": "TOS",
+  "Type": "Element",
+  "TaxonomyType": "Dropdown",
+  "Id": "T5i53ClGMUSQgQM6I5uVAw",
+  "Reference": "mSNgj_GecEu9zh6FUuGNlQ/T5i53ClGMUSQgQM6I5uVAw",
+  "ParentRef": "mSNgj_GecEu9zh6FUuGNlQ/T_hElVQETU2Z2LF2ruXJMw",
+  "Created": "2026-12-09T20:38:10.9806878Z",
+  "Updated": "2026-12-09T20:38:10.9806878Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

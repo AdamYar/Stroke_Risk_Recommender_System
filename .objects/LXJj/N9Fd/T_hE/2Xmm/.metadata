@@ -1,0 +1,14 @@
+﻿{
+  "Name": "BMI",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "2Xmmjgdvlk6pbaUZ7KCNZA",
+  "Reference": "mSNgj_GecEu9zh6FUuGNlQ/2Xmmjgdvlk6pbaUZ7KCNZA",
+  "ParentRef": "mSNgj_GecEu9zh6FUuGNlQ/T_hElVQETU2Z2LF2ruXJMw",
+  "Created": "2026-12-09T19:20:22.3460397Z",
+  "Updated": "2026-12-09T19:20:22.3460397Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

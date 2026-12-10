@@ -1,0 +1,996 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Main" sap2010:ExpressionActivityEditor.ExpressionActivityEditor="C#" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Drawing;assembly=System.Drawing.Common" xmlns:sd1="clr-namespace:System.Drawing;assembly=System.Drawing.Primitives" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Text</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>Windows.Win32.Foundation</x:String>
+      <x:String>Windows.Win32.Graphics.GdiPlus</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities.Services.RuntimeAnalyze.Contracts</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.CV</x:String>
+      <x:String>UiPath.Platform.ResourceHandling</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.CSharp</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization</AssemblyReference>
+      <AssemblyReference>System.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.ServiceModel.Activities</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="878.8000000000001,2740.8" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <Sequence.Variables>
+      <Variable x:TypeArguments="x:String" Name="Password">
+        <Variable.Default>
+          <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_6">"A@#ilopm571"</CSharpValue>
+        </Variable.Default>
+      </Variable>
+      <Variable x:TypeArguments="x:String" Name="UserName">
+        <Variable.Default>
+          <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_61">"EMIN6"</CSharpValue>
+        </Variable.Default>
+      </Variable>
+      <Variable x:TypeArguments="x:Boolean" Name="DoYouHaveAccount">
+        <Variable.Default>
+          <CSharpValue x:TypeArguments="x:Boolean" sap2010:WorkflowViewState.IdRef="CSharpValue`1_62">true</CSharpValue>
+        </Variable.Default>
+      </Variable>
+      <Variable x:TypeArguments="x:String" Name="EmailAddress">
+        <Variable.Default>
+          <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_13">"Emin.Yarkant@gmail.com"</CSharpValue>
+        </Variable.Default>
+      </Variable>
+      <Variable x:TypeArguments="x:String" Name="PatientName">
+        <Variable.Default>
+          <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_27">"abdulMalik"</CSharpValue>
+        </Variable.Default>
+      </Variable>
+      <Variable x:TypeArguments="x:String" Name="Gender">
+        <Variable.Default>
+          <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_32">"Male"</CSharpValue>
+        </Variable.Default>
+      </Variable>
+      <Variable x:TypeArguments="x:String" Name="Systolic_BP">
+        <Variable.Default>
+          <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_56">"95"</CSharpValue>
+        </Variable.Default>
+      </Variable>
+      <Variable x:TypeArguments="x:String" Name="BMI">
+        <Variable.Default>
+          <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_38">"20"</CSharpValue>
+        </Variable.Default>
+      </Variable>
+      <Variable x:TypeArguments="x:String" Name="GlucoseLevel">
+        <Variable.Default>
+          <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_52">"5"</CSharpValue>
+        </Variable.Default>
+      </Variable>
+      <Variable x:TypeArguments="x:String" Name="Age">
+        <Variable.Default>
+          <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_40">"20"</CSharpValue>
+        </Variable.Default>
+      </Variable>
+      <Variable x:TypeArguments="x:String" Name="MRS">
+        <Variable.Default>
+          <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_42">"4"</CSharpValue>
+        </Variable.Default>
+      </Variable>
+      <Variable x:TypeArguments="x:String" Name="DiastolicBP">
+        <Variable.Default>
+          <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_54">"120"</CSharpValue>
+        </Variable.Default>
+      </Variable>
+      <Variable x:TypeArguments="x:String" Name="Smoking">
+        <Variable.Default>
+          <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_46">"No"</CSharpValue>
+        </Variable.Default>
+      </Variable>
+      <Variable x:TypeArguments="x:String" Name="Cholesterol">
+        <Variable.Default>
+          <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_55">"5"</CSharpValue>
+        </Variable.Default>
+      </Variable>
+      <Variable x:TypeArguments="x:String" Name="TOS">
+        <Variable.Default>
+          <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_50">"Arterial"</CSharpValue>
+        </Variable.Default>
+      </Variable>
+    </Sequence.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <Sequence DisplayName="Login the Application" sap:VirtualizedContainerService.HintSize="822.4,2717.6" sap2010:WorkflowViewState.IdRef="Sequence_2">
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+      <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Chrome Stroke Home Page" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="788.8,2634.4" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="DebuggerApi" ScopeGuid="374e21dc-bf4e-42e2-988e-72a2ccce71aa" Version="V2" WindowResize="Maximize">
+        <uix:NApplicationCard.Body>
+          <ActivityAction x:TypeArguments="x:Object">
+            <ActivityAction.Argument>
+              <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+            </ActivityAction.Argument>
+            <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="787.2,2440" sap2010:WorkflowViewState.IdRef="Sequence_3">
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+              <Sequence sap:VirtualizedContainerService.HintSize="753.6,2380" sap2010:WorkflowViewState.IdRef="Sequence_5">
+                <sap:WorkflowViewStateService.ViewState>
+                  <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                  </scg:Dictionary>
+                </sap:WorkflowViewStateService.ViewState>
+                <If sap:VirtualizedContainerService.HintSize="720,2248.8" sap2010:WorkflowViewState.IdRef="If_1">
+                  <If.Condition>
+                    <InArgument x:TypeArguments="x:Boolean">
+                      <CSharpValue x:TypeArguments="x:Boolean" sap2010:WorkflowViewState.IdRef="CSharpValue`1_3">DoYouHaveAccount</CSharpValue>
+                    </InArgument>
+                  </If.Condition>
+                  <If.Then>
+                    <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="718.4,108" sap2010:WorkflowViewState.IdRef="Sequence_6">
+                      <sap:WorkflowViewStateService.ViewState>
+                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        </scg:Dictionary>
+                      </sap:WorkflowViewStateService.ViewState>
+                      <Sequence DisplayName="Sequence for login" sap:VirtualizedContainerService.HintSize="684.8,48" sap2010:WorkflowViewState.IdRef="Sequence_9">
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                        <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Log In'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,265.6" sap2010:WorkflowViewState.IdRef="NClick_6" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="374e21dc-bf4e-42e2-988e-72a2ccce71aa" Version="V5">
+                          <uix:NClick.Target>
+                            <uix:TargetAnchorable BrowserURL="mamatjanlab.com/stroke" ContentHash="-_f-XHkUXEycaDX6VVJ49A" DesignTimeRectangle="1513, 142, 160, 72" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aria-role='button' tag='A' /&gt;" Guid="222c282a-3102-4358-8ed6-0c8c93a52350" InformativeScreenshot="fc5f57bc94f4a3946a0505af02637f6d.jpg" Reference="mSNgj_GecEu9zh6FUuGNlQ/6_ASguEc0Uus4GrjtsY4bA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Stroke Home Page' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                          </uix:NClick.Target>
+                          <uix:NClick.VerifyOptions>
+                            <uix:VerifyExecutionOptions Mode="Appears">
+                              <uix:VerifyExecutionOptions.Retry>
+                                <InArgument x:TypeArguments="x:Boolean" />
+                              </uix:VerifyExecutionOptions.Retry>
+                              <uix:VerifyExecutionOptions.Target>
+                                <uix:TargetAnchorable BrowserURL="mamatjanlab.com/stroke_login" ContentHash="OTWcryTjpEq12w-Ul752rg" DesignTimeRectangle="753, 481, 413, 68" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='P' /&gt;" Guid="32fb5607-be7d-4cfa-b1cb-95bc57536df7" InformativeScreenshot="7148c1ed990c0596158d3b91255ed749.jpg" Reference="mSNgj_GecEu9zh6FUuGNlQ/ywAZKYlsw02hRKg4WrI5HQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Stroke Login' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                              </uix:VerifyExecutionOptions.Target>
+                              <uix:VerifyExecutionOptions.Timeout>
+                                <InArgument x:TypeArguments="x:Double" />
+                              </uix:VerifyExecutionOptions.Timeout>
+                            </uix:VerifyExecutionOptions>
+                          </uix:NClick.VerifyOptions>
+                        </uix:NClick>
+                        <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'INPUT'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,245.6" sap2010:WorkflowViewState.IdRef="NTypeInto_2" InteractionMode="SameAsCard" ScopeIdentifier="374e21dc-bf4e-42e2-988e-72a2ccce71aa" Version="V5">
+                          <uix:NTypeInto.Target>
+                            <uix:TargetAnchorable BrowserURL="mamatjanlab.com/stroke_login" ContentHash="8IxxVUTglkaJvInz01mi6A" DesignTimeRectangle="809, 589, 357, 64" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='INPUT' type='text' /&gt;" Guid="5db1e4b0-0b53-46c0-90c9-191eb9990d6e" InformativeScreenshot="972f479c4b5426231ed75ac67dd8b985.jpg" Reference="mSNgj_GecEu9zh6FUuGNlQ/FUZ8JHDA3kyL2NyTZDf9yw" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Stroke Login' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                          </uix:NTypeInto.Target>
+                          <uix:NTypeInto.Text>
+                            <InArgument x:TypeArguments="x:String">
+                              <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_5">UserName</CSharpValue>
+                            </InArgument>
+                          </uix:NTypeInto.Text>
+                          <uix:NTypeInto.VerifyOptions>
+                            <uix:VerifyExecutionTypeIntoOptions Mode="Appears">
+                              <uix:VerifyExecutionTypeIntoOptions.Retry>
+                                <InArgument x:TypeArguments="x:Boolean" />
+                              </uix:VerifyExecutionTypeIntoOptions.Retry>
+                              <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                <InArgument x:TypeArguments="x:Double" />
+                              </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                            </uix:VerifyExecutionTypeIntoOptions>
+                          </uix:NTypeInto.VerifyOptions>
+                        </uix:NTypeInto>
+                        <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'INPUT(1)'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,245.6" sap2010:WorkflowViewState.IdRef="NTypeInto_3" InteractionMode="SameAsCard" ScopeIdentifier="374e21dc-bf4e-42e2-988e-72a2ccce71aa" Version="V5">
+                          <uix:NTypeInto.Target>
+                            <uix:TargetAnchorable BrowserURL="mamatjanlab.com/stroke_login" ContentHash="Al7T6l4I90Sk0phU60t4Yg" DesignTimeRectangle="812, 678, 354, 65" ElementType="InputBoxPassword" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='INPUT' type='password' /&gt;" Guid="58ce3e34-4252-4c03-b64c-4f51d4a3ae44" InformativeScreenshot="b3e5be80424b3331681628c8fdd014e1.jpg" Reference="mSNgj_GecEu9zh6FUuGNlQ/1paDHqs9FU6RAXUaESAqcA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Stroke Login' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                          </uix:NTypeInto.Target>
+                          <uix:NTypeInto.Text>
+                            <InArgument x:TypeArguments="x:String">
+                              <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_7">Password</CSharpValue>
+                            </InArgument>
+                          </uix:NTypeInto.Text>
+                          <uix:NTypeInto.VerifyOptions>
+                            <uix:VerifyExecutionTypeIntoOptions Mode="Appears">
+                              <uix:VerifyExecutionTypeIntoOptions.Retry>
+                                <InArgument x:TypeArguments="x:Boolean" />
+                              </uix:VerifyExecutionTypeIntoOptions.Retry>
+                              <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                <InArgument x:TypeArguments="x:Double" />
+                              </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                            </uix:VerifyExecutionTypeIntoOptions>
+                          </uix:NTypeInto.VerifyOptions>
+                        </uix:NTypeInto>
+                        <uix:NClick ActivateBefore="True" ClickType="Single" ContinueOnError="False" DisplayName="Click 'Login'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,265.6" sap2010:WorkflowViewState.IdRef="NClick_3" InteractionMode="DebuggerApi" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="374e21dc-bf4e-42e2-988e-72a2ccce71aa" Version="V5">
+                          <uix:NClick.Target>
+                            <uix:TargetAnchorable BrowserURL="mamatjanlab.com/stroke_login" ContentHash="T0WBWHa4AkmiUXWyWJmTMQ" DesignTimeRectangle="753, 778, 413, 70" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='BUTTON' /&gt;" Guid="e35930a9-755a-46f3-987d-a2954947f1b0" InformativeScreenshot="0bd97997504e3ea068f1f15ea2f903b8.jpg" Reference="mSNgj_GecEu9zh6FUuGNlQ/1-AtRBfbG0ahutjFn0b5XQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Stroke Login' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                          </uix:NClick.Target>
+                          <uix:NClick.VerifyOptions>
+                            <uix:VerifyExecutionOptions Mode="Appears">
+                              <uix:VerifyExecutionOptions.Retry>
+                                <InArgument x:TypeArguments="x:Boolean" />
+                              </uix:VerifyExecutionOptions.Retry>
+                              <uix:VerifyExecutionOptions.Target>
+                                <uix:TargetAnchorable BrowserURL="mamatjanlab.com/stroke_form" ContentHash="pI7GTqfI1UeKUct6uEo22w" DesignTimeRectangle="373, 572, 132, 32" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='LABEL' /&gt;" Guid="f21ee115-c8d0-4ae7-96bc-38f5999f7831" InformativeScreenshot="46d90b682c323295ee05cc63b9c63613.jpg" Reference="mSNgj_GecEu9zh6FUuGNlQ/JloKAAgqR0CwepSgW43Zgw" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Stroke Upload' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                              </uix:VerifyExecutionOptions.Target>
+                              <uix:VerifyExecutionOptions.Timeout>
+                                <InArgument x:TypeArguments="x:Double" />
+                              </uix:VerifyExecutionOptions.Timeout>
+                            </uix:VerifyExecutionOptions>
+                          </uix:NClick.VerifyOptions>
+                        </uix:NClick>
+                        <WriteLine DisplayName="Write Line" sap:VirtualizedContainerService.HintSize="616,113.6" sap2010:WorkflowViewState.IdRef="WriteLine_1" Text="The login the Stroke Risk Recommender System is successful " />
+                      </Sequence>
+                    </Sequence>
+                  </If.Then>
+                  <If.Else>
+                    <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="718.4,1970.4" sap2010:WorkflowViewState.IdRef="Sequence_7">
+                      <sap:WorkflowViewStateService.ViewState>
+                        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                        </scg:Dictionary>
+                      </sap:WorkflowViewStateService.ViewState>
+                      <Sequence DisplayName="Sequence for Sign up the Patient" sap:VirtualizedContainerService.HintSize="684.8,1862.4" sap2010:WorkflowViewState.IdRef="Sequence_13">
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                        <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Sign Up'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="651.2,265.6" sap2010:WorkflowViewState.IdRef="NClick_4" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="374e21dc-bf4e-42e2-988e-72a2ccce71aa" Version="V5">
+                          <uix:NClick.Target>
+                            <uix:TargetAnchorable BrowserURL="mamatjanlab.com/stroke" ContentHash="GyrzI_4I7UelRyEj2RlWcQ" DesignTimeRectangle="1739, 115, 142, 58" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='                     Sign Up                 ' aria-role='button' tag='A' innertext='                     Sign Up                 ' role='element' visibleinnertext='Sign Up' /&gt;" Guid="5016c714-4746-46ab-8e0a-1c072dd6476a" InformativeScreenshot="41f224d68168d33a6f641eeaa1ad87a4.jpg" Reference="mSNgj_GecEu9zh6FUuGNlQ/q3fyEoauc0mLGpw1a7ybKA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Stroke Home Page' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                          </uix:NClick.Target>
+                          <uix:NClick.VerifyOptions>
+                            <uix:VerifyExecutionOptions Mode="Appears">
+                              <uix:VerifyExecutionOptions.Retry>
+                                <InArgument x:TypeArguments="x:Boolean" />
+                              </uix:VerifyExecutionOptions.Retry>
+                              <uix:VerifyExecutionOptions.Target>
+                                <uix:TargetAnchorable BrowserURL="mamatjanlab.com/stroke_register" ContentHash="rblQIb6_nU2vSVtIuY47uw" DesignTimeRectangle="728, 406, 463, 60" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='H1' /&gt;" Guid="088731f2-4f3e-4255-a4f9-bd7f93f3bb76" InformativeScreenshot="e04b70d3069cfcf12b2aa6c3c3279748.jpg" Reference="mSNgj_GecEu9zh6FUuGNlQ/oPC8W0OPp0qVqLBETFAZLA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Stroke Register Page' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                              </uix:VerifyExecutionOptions.Target>
+                              <uix:VerifyExecutionOptions.Timeout>
+                                <InArgument x:TypeArguments="x:Double" />
+                              </uix:VerifyExecutionOptions.Timeout>
+                            </uix:VerifyExecutionOptions>
+                          </uix:NClick.VerifyOptions>
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                        </uix:NClick>
+                        <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'INPUT id_username'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="651.2,245.6" sap2010:WorkflowViewState.IdRef="NTypeInto_4" InteractionMode="SameAsCard" ScopeIdentifier="374e21dc-bf4e-42e2-988e-72a2ccce71aa" Version="V5">
+                          <uix:NTypeInto.Target>
+                            <uix:TargetAnchorable BrowserURL="mamatjanlab.com/stroke_register" ContentHash="1lbw0eTPgk-1GQScA6dkPw" DesignTimeRectangle="784, 589, 407, 64" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='id_username' tag='INPUT' /&gt;" Guid="0f170774-040b-4878-89d4-2a708e2f22f3" InformativeScreenshot="f3ecf233be10bc1c7a1310f8231eb148.jpg" Reference="mSNgj_GecEu9zh6FUuGNlQ/hNqik0TZPk-AefkHetphzQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Stroke Register Page' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                          </uix:NTypeInto.Target>
+                          <uix:NTypeInto.Text>
+                            <InArgument x:TypeArguments="x:String">
+                              <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_14">UserName</CSharpValue>
+                            </InArgument>
+                          </uix:NTypeInto.Text>
+                          <uix:NTypeInto.VerifyOptions>
+                            <uix:VerifyExecutionTypeIntoOptions Mode="Appears">
+                              <uix:VerifyExecutionTypeIntoOptions.Retry>
+                                <InArgument x:TypeArguments="x:Boolean" />
+                              </uix:VerifyExecutionTypeIntoOptions.Retry>
+                              <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                <InArgument x:TypeArguments="x:Double" />
+                              </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                            </uix:VerifyExecutionTypeIntoOptions>
+                          </uix:NTypeInto.VerifyOptions>
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                        </uix:NTypeInto>
+                        <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'INPUT id_email'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="651.2,56.8" sap2010:WorkflowViewState.IdRef="NTypeInto_5" InteractionMode="SameAsCard" ScopeIdentifier="374e21dc-bf4e-42e2-988e-72a2ccce71aa" Version="V5">
+                          <uix:NTypeInto.Target>
+                            <uix:TargetAnchorable BrowserURL="mamatjanlab.com/stroke_register" ContentHash="v4nZvLI-tkyAb1rxqwEz6A" DesignTimeRectangle="784, 678, 407, 65" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='id_email' tag='INPUT' /&gt;" Guid="96548196-7d12-4881-8b0b-baab6be4e7c1" InformativeScreenshot="d8bb41c3ec4b166e1e920f3bf6a03589.jpg" Reference="mSNgj_GecEu9zh6FUuGNlQ/md3Ps3rwFEerLD4KwmgfAw" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Stroke Register Page' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                          </uix:NTypeInto.Target>
+                          <uix:NTypeInto.Text>
+                            <InArgument x:TypeArguments="x:String">
+                              <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_15">EmailAddress</CSharpValue>
+                            </InArgument>
+                          </uix:NTypeInto.Text>
+                          <uix:NTypeInto.VerifyOptions>
+                            <uix:VerifyExecutionTypeIntoOptions Mode="Appears">
+                              <uix:VerifyExecutionTypeIntoOptions.Retry>
+                                <InArgument x:TypeArguments="x:Boolean" />
+                              </uix:VerifyExecutionTypeIntoOptions.Retry>
+                              <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                <InArgument x:TypeArguments="x:Double" />
+                              </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                            </uix:VerifyExecutionTypeIntoOptions>
+                          </uix:NTypeInto.VerifyOptions>
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                        </uix:NTypeInto>
+                        <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'INPUT id_password1'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="651.2,56.8" sap2010:WorkflowViewState.IdRef="NTypeInto_6" InteractionMode="SameAsCard" ScopeIdentifier="374e21dc-bf4e-42e2-988e-72a2ccce71aa" Version="V5">
+                          <uix:NTypeInto.Target>
+                            <uix:TargetAnchorable BrowserURL="mamatjanlab.com/stroke_register" ContentHash="OYZtvnQdMUu6rgs-oT6gxg" DesignTimeRectangle="787, 768, 404, 64" ElementType="InputBoxPassword" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='id_password1' tag='INPUT' /&gt;" Guid="557a1b8c-362b-4278-a3fb-46ef6673a826" InformativeScreenshot="6a948b69b0fee6dcc178648ce0cb0435.jpg" Reference="mSNgj_GecEu9zh6FUuGNlQ/aJBjpU2r4U-cON8we9xL7Q" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Stroke Register Page' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                          </uix:NTypeInto.Target>
+                          <uix:NTypeInto.Text>
+                            <InArgument x:TypeArguments="x:String">
+                              <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_9">Password</CSharpValue>
+                            </InArgument>
+                          </uix:NTypeInto.Text>
+                          <uix:NTypeInto.VerifyOptions>
+                            <uix:VerifyExecutionTypeIntoOptions Mode="Appears">
+                              <uix:VerifyExecutionTypeIntoOptions.Retry>
+                                <InArgument x:TypeArguments="x:Boolean" />
+                              </uix:VerifyExecutionTypeIntoOptions.Retry>
+                              <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                <InArgument x:TypeArguments="x:Double" />
+                              </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                            </uix:VerifyExecutionTypeIntoOptions>
+                          </uix:NTypeInto.VerifyOptions>
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                        </uix:NTypeInto>
+                        <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'INPUT id_password2'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="651.2,56.8" sap2010:WorkflowViewState.IdRef="NTypeInto_7" InteractionMode="SameAsCard" ScopeIdentifier="374e21dc-bf4e-42e2-988e-72a2ccce71aa" Version="V5">
+                          <uix:NTypeInto.Target>
+                            <uix:TargetAnchorable BrowserURL="mamatjanlab.com/stroke_register" ContentHash="tDqjt2D2L0WGFQbFfCT1zw" DesignTimeRectangle="830, 732, 323, 52" ElementType="InputBoxPassword" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='id_password2' tag='INPUT' /&gt;" Guid="4b409216-86ea-416f-820d-44dae314c057" InformativeScreenshot="5e55cefda8be11cc7740aae7327051f8.jpg" Reference="mSNgj_GecEu9zh6FUuGNlQ/q4lTQHjWiEOHH1A0O3szPg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Stroke Register Page' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                          </uix:NTypeInto.Target>
+                          <uix:NTypeInto.Text>
+                            <InArgument x:TypeArguments="x:String">
+                              <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_11">Password</CSharpValue>
+                            </InArgument>
+                          </uix:NTypeInto.Text>
+                          <uix:NTypeInto.VerifyOptions>
+                            <uix:VerifyExecutionTypeIntoOptions Mode="Appears">
+                              <uix:VerifyExecutionTypeIntoOptions.Retry>
+                                <InArgument x:TypeArguments="x:Boolean" />
+                              </uix:VerifyExecutionTypeIntoOptions.Retry>
+                              <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                <InArgument x:TypeArguments="x:Double" />
+                              </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                            </uix:VerifyExecutionTypeIntoOptions>
+                          </uix:NTypeInto.VerifyOptions>
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                        </uix:NTypeInto>
+                        <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Register Account'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="651.2,193.6" sap2010:WorkflowViewState.IdRef="NClick_5" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="374e21dc-bf4e-42e2-988e-72a2ccce71aa" Version="V5">
+                          <uix:NClick.Target>
+                            <uix:TargetAnchorable BrowserURL="mamatjanlab.com/stroke_register" ContentHash="6af0CHyCxkmhk1qNUa4-uw" DesignTimeRectangle="783, 812, 370, 56" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='BUTTON' /&gt;" Guid="96c418b7-7d74-49b1-97d9-bebee6293bd4" InformativeScreenshot="fa93b5997bd38aa171209c83dd50773f.jpg" Reference="mSNgj_GecEu9zh6FUuGNlQ/Y2HpqPFOeU2A59rAxgEBuw" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Stroke Register Page' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                          </uix:NClick.Target>
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                        </uix:NClick>
+                        <uix:NCheckState DisplayName="Check App State 'A user with that userna…'" HealingAgentBehavior="Disabled" sap:VirtualizedContainerService.HintSize="651.2,895.2" sap2010:WorkflowViewState.IdRef="NCheckState_2" ScopeIdentifier="374e21dc-bf4e-42e2-988e-72a2ccce71aa" Version="V5">
+                          <uix:NCheckState.IfExists>
+                            <Sequence DisplayName="Target appears" sap:VirtualizedContainerService.HintSize="649.6,469.6" sap2010:WorkflowViewState.IdRef="Sequence_18">
+                              <sap:WorkflowViewStateService.ViewState>
+                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                </scg:Dictionary>
+                              </sap:WorkflowViewStateService.ViewState>
+                              <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="616,174.4" sap2010:WorkflowViewState.IdRef="LogMessage_1" Level="Error">
+                                <ui:LogMessage.Message>
+                                  <InArgument x:TypeArguments="x:Object">
+                                    <CSharpValue x:TypeArguments="x:Object" sap2010:WorkflowViewState.IdRef="CSharpValue`1_60">"The user already exist, Please user different username ! "</CSharpValue>
+                                  </InArgument>
+                                </ui:LogMessage.Message>
+                              </ui:LogMessage>
+                              <uix:NNavigateBrowser Action="CloseTab" DisplayName="Navigate Browser - Close Tab" sap:VirtualizedContainerService.HintSize="616,121.6" sap2010:WorkflowViewState.IdRef="NNavigateBrowser_2" ScopeIdentifier="374e21dc-bf4e-42e2-988e-72a2ccce71aa" Version="V5" />
+                              <TerminateWorkflow DisplayName="Terminate Workflow" sap:VirtualizedContainerService.HintSize="616,113.6" sap2010:WorkflowViewState.IdRef="TerminateWorkflow_1" Reason="The username already exist, Please use different username !" />
+                            </Sequence>
+                          </uix:NCheckState.IfExists>
+                          <uix:NCheckState.IfNotExists>
+                            <Sequence DisplayName="Target does not appear" sap:VirtualizedContainerService.HintSize="649.6,89.6" sap2010:WorkflowViewState.IdRef="Sequence_19">
+                              <sap:WorkflowViewStateService.ViewState>
+                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                </scg:Dictionary>
+                              </sap:WorkflowViewStateService.ViewState>
+                            </Sequence>
+                          </uix:NCheckState.IfNotExists>
+                          <uix:NCheckState.Target>
+                            <uix:TargetAnchorable BrowserURL="mamatjanlab.com/stroke_register" ContentHash="LoLEAO42Vk68S9bn2etQ1w" DesignTimeRectangle="831, 878, 298, 23" ElementType="ListItem" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='LI' aaname='A user with that username already exists.' innertext='A user with that username already exists.' /&gt;" Guid="7fc9bd2c-cfda-4312-869e-9eb0a3a29b01" InformativeScreenshot="1f1a6528acf2eb0df924c55cfe32cdaa.jpg" Reference="mSNgj_GecEu9zh6FUuGNlQ/70ygMKEnJkSdRjR4QOc0gw" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Stroke Register Page' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                          </uix:NCheckState.Target>
+                        </uix:NCheckState>
+                      </Sequence>
+                      <Sequence DisplayName="Sequence for login" sap:VirtualizedContainerService.HintSize="684.8,48" sap2010:WorkflowViewState.IdRef="Sequence_10">
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                        <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Log In'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="651.2,265.6" sap2010:WorkflowViewState.IdRef="NClick_7" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="374e21dc-bf4e-42e2-988e-72a2ccce71aa" Version="V5">
+                          <uix:NClick.Target>
+                            <uix:TargetAnchorable BrowserURL="mamatjanlab.com/stroke" ContentHash="-_f-XHkUXEycaDX6VVJ49A" DesignTimeRectangle="1513, 142, 160, 72" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aria-role='button' tag='A' /&gt;" Guid="222c282a-3102-4358-8ed6-0c8c93a52350" InformativeScreenshot="fc5f57bc94f4a3946a0505af02637f6d.jpg" Reference="mSNgj_GecEu9zh6FUuGNlQ/6_ASguEc0Uus4GrjtsY4bA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Stroke Home Page' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                          </uix:NClick.Target>
+                          <uix:NClick.VerifyOptions>
+                            <uix:VerifyExecutionOptions Mode="Appears">
+                              <uix:VerifyExecutionOptions.Retry>
+                                <InArgument x:TypeArguments="x:Boolean" />
+                              </uix:VerifyExecutionOptions.Retry>
+                              <uix:VerifyExecutionOptions.Target>
+                                <uix:TargetAnchorable BrowserURL="mamatjanlab.com/stroke_login" ContentHash="OTWcryTjpEq12w-Ul752rg" DesignTimeRectangle="753, 481, 413, 68" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='P' /&gt;" Guid="32fb5607-be7d-4cfa-b1cb-95bc57536df7" InformativeScreenshot="7148c1ed990c0596158d3b91255ed749.jpg" Reference="mSNgj_GecEu9zh6FUuGNlQ/ywAZKYlsw02hRKg4WrI5HQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Stroke Login' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                              </uix:VerifyExecutionOptions.Target>
+                              <uix:VerifyExecutionOptions.Timeout>
+                                <InArgument x:TypeArguments="x:Double" />
+                              </uix:VerifyExecutionOptions.Timeout>
+                            </uix:VerifyExecutionOptions>
+                          </uix:NClick.VerifyOptions>
+                        </uix:NClick>
+                        <uix:NCheckState DisplayName="Check App State 'Intermediate D3D Window'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="651.2,944.8" sap2010:WorkflowViewState.IdRef="NCheckState_1" ScopeIdentifier="374e21dc-bf4e-42e2-988e-72a2ccce71aa" Version="V5">
+                          <uix:NCheckState.IfExists>
+                            <Sequence DisplayName="Target appears" sap:VirtualizedContainerService.HintSize="649.6,510.4" sap2010:WorkflowViewState.IdRef="Sequence_11">
+                              <sap:WorkflowViewStateService.ViewState>
+                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                </scg:Dictionary>
+                              </sap:WorkflowViewStateService.ViewState>
+                              <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Save'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,193.6" sap2010:WorkflowViewState.IdRef="NClick_9" InteractionMode="HardwareEvents" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="374e21dc-bf4e-42e2-988e-72a2ccce71aa" Version="V5">
+                                <uix:NClick.Target>
+                                  <uix:TargetAnchorable BrowserURL="mamatjanlab.com/stroke" ContentHash="5ehHWMu_AEeICHrR64kbFA" DesignTimeRectangle="303, 348, 117, 48" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='Save password?' role='alert' /&gt;&lt;ctrl name='Save' role='push button' text='Save' /&gt;" Guid="b35a6865-95bc-485b-8d98-192a8fcb9443" InformativeScreenshot="0ee34152ba01ddb0dc2fd3c8966e4dcf.jpg" Reference="mSNgj_GecEu9zh6FUuGNlQ/0ZmXY6X6gkyRxGI0L6RA3w" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='Chrome_WidgetWin_1' title='Save password?' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                </uix:NClick.Target>
+                              </uix:NClick>
+                              <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Log In'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,256.8" sap2010:WorkflowViewState.IdRef="NClick_11" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="374e21dc-bf4e-42e2-988e-72a2ccce71aa" Version="V5">
+                                <uix:NClick.Target>
+                                  <uix:TargetAnchorable BrowserURL="mamatjanlab.com/stroke" ContentHash="-_f-XHkUXEycaDX6VVJ49A" DesignTimeRectangle="1513, 142, 160, 72" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aria-role='button' tag='A' /&gt;" Guid="222c282a-3102-4358-8ed6-0c8c93a52350" InformativeScreenshot="fc5f57bc94f4a3946a0505af02637f6d.jpg" Reference="mSNgj_GecEu9zh6FUuGNlQ/6_ASguEc0Uus4GrjtsY4bA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Stroke Home Page' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                </uix:NClick.Target>
+                                <uix:NClick.VerifyOptions>
+                                  <uix:VerifyExecutionOptions Mode="Appears">
+                                    <uix:VerifyExecutionOptions.Retry>
+                                      <InArgument x:TypeArguments="x:Boolean" />
+                                    </uix:VerifyExecutionOptions.Retry>
+                                    <uix:VerifyExecutionOptions.Target>
+                                      <uix:TargetAnchorable BrowserURL="mamatjanlab.com/stroke_login" ContentHash="OTWcryTjpEq12w-Ul752rg" DesignTimeRectangle="753, 481, 413, 68" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='P' /&gt;" Guid="32fb5607-be7d-4cfa-b1cb-95bc57536df7" InformativeScreenshot="7148c1ed990c0596158d3b91255ed749.jpg" Reference="mSNgj_GecEu9zh6FUuGNlQ/ywAZKYlsw02hRKg4WrI5HQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Stroke Login' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                    </uix:VerifyExecutionOptions.Target>
+                                    <uix:VerifyExecutionOptions.Timeout>
+                                      <InArgument x:TypeArguments="x:Double" />
+                                    </uix:VerifyExecutionOptions.Timeout>
+                                  </uix:VerifyExecutionOptions>
+                                </uix:NClick.VerifyOptions>
+                              </uix:NClick>
+                            </Sequence>
+                          </uix:NCheckState.IfExists>
+                          <uix:NCheckState.IfNotExists>
+                            <Sequence DisplayName="Target does not appear" sap:VirtualizedContainerService.HintSize="649.6,89.6" sap2010:WorkflowViewState.IdRef="Sequence_12">
+                              <sap:WorkflowViewStateService.ViewState>
+                                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                </scg:Dictionary>
+                              </sap:WorkflowViewStateService.ViewState>
+                            </Sequence>
+                          </uix:NCheckState.IfNotExists>
+                          <uix:NCheckState.Target>
+                            <uix:TargetAnchorable BrowserURL="mamatjanlab.com/stroke" ContentHash="GBqQkGqGwUit44FqPikZUA" DesignTimeRectangle="0, 0, 578, 513" ElementType="Container" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd cls='Intermediate D3D Window' aastate='unavailable, focusable' /&gt;" Guid="d2f7fdef-f26f-4832-9d69-2bf47159b07d" InformativeScreenshot="26f3361ca099d058a43c9a1d5a802af8.jpg" Reference="mSNgj_GecEu9zh6FUuGNlQ/Y1SMktV6L02mTxCD4MNsKg" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='Chrome_WidgetWin_1' title='Save password?' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                          </uix:NCheckState.Target>
+                        </uix:NCheckState>
+                        <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'INPUT'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="651.2,245.6" sap2010:WorkflowViewState.IdRef="NTypeInto_8" InteractionMode="SameAsCard" ScopeIdentifier="374e21dc-bf4e-42e2-988e-72a2ccce71aa" Version="V5">
+                          <uix:NTypeInto.Target>
+                            <uix:TargetAnchorable BrowserURL="mamatjanlab.com/stroke_login" ContentHash="8IxxVUTglkaJvInz01mi6A" DesignTimeRectangle="809, 589, 357, 64" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='INPUT' type='text' /&gt;" Guid="5db1e4b0-0b53-46c0-90c9-191eb9990d6e" InformativeScreenshot="972f479c4b5426231ed75ac67dd8b985.jpg" Reference="mSNgj_GecEu9zh6FUuGNlQ/FUZ8JHDA3kyL2NyTZDf9yw" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Stroke Login' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                          </uix:NTypeInto.Target>
+                          <uix:NTypeInto.Text>
+                            <InArgument x:TypeArguments="x:String">
+                              <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_19">UserName</CSharpValue>
+                            </InArgument>
+                          </uix:NTypeInto.Text>
+                          <uix:NTypeInto.VerifyOptions>
+                            <uix:VerifyExecutionTypeIntoOptions Mode="Appears">
+                              <uix:VerifyExecutionTypeIntoOptions.Retry>
+                                <InArgument x:TypeArguments="x:Boolean" />
+                              </uix:VerifyExecutionTypeIntoOptions.Retry>
+                              <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                <InArgument x:TypeArguments="x:Double" />
+                              </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                            </uix:VerifyExecutionTypeIntoOptions>
+                          </uix:NTypeInto.VerifyOptions>
+                        </uix:NTypeInto>
+                        <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'INPUT(1)'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="651.2,245.6" sap2010:WorkflowViewState.IdRef="NTypeInto_9" InteractionMode="SameAsCard" ScopeIdentifier="374e21dc-bf4e-42e2-988e-72a2ccce71aa" Version="V5">
+                          <uix:NTypeInto.Target>
+                            <uix:TargetAnchorable BrowserURL="mamatjanlab.com/stroke_login" ContentHash="Al7T6l4I90Sk0phU60t4Yg" DesignTimeRectangle="812, 678, 354, 65" ElementType="InputBoxPassword" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='INPUT' type='password' /&gt;" Guid="58ce3e34-4252-4c03-b64c-4f51d4a3ae44" InformativeScreenshot="b3e5be80424b3331681628c8fdd014e1.jpg" Reference="mSNgj_GecEu9zh6FUuGNlQ/1paDHqs9FU6RAXUaESAqcA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Stroke Login' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                          </uix:NTypeInto.Target>
+                          <uix:NTypeInto.Text>
+                            <InArgument x:TypeArguments="x:String">
+                              <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_20">Password</CSharpValue>
+                            </InArgument>
+                          </uix:NTypeInto.Text>
+                          <uix:NTypeInto.VerifyOptions>
+                            <uix:VerifyExecutionTypeIntoOptions Mode="Appears">
+                              <uix:VerifyExecutionTypeIntoOptions.Retry>
+                                <InArgument x:TypeArguments="x:Boolean" />
+                              </uix:VerifyExecutionTypeIntoOptions.Retry>
+                              <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                <InArgument x:TypeArguments="x:Double" />
+                              </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                            </uix:VerifyExecutionTypeIntoOptions>
+                          </uix:NTypeInto.VerifyOptions>
+                        </uix:NTypeInto>
+                        <uix:NClick ActivateBefore="True" ClickType="Single" ContinueOnError="False" DisplayName="Click 'Login'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="651.2,256.8" sap2010:WorkflowViewState.IdRef="NClick_8" InteractionMode="DebuggerApi" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="374e21dc-bf4e-42e2-988e-72a2ccce71aa" Version="V5">
+                          <uix:NClick.Target>
+                            <uix:TargetAnchorable BrowserURL="mamatjanlab.com/stroke_login" ContentHash="T0WBWHa4AkmiUXWyWJmTMQ" DesignTimeRectangle="753, 778, 413, 70" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='BUTTON' /&gt;" Guid="e35930a9-755a-46f3-987d-a2954947f1b0" InformativeScreenshot="0bd97997504e3ea068f1f15ea2f903b8.jpg" Reference="mSNgj_GecEu9zh6FUuGNlQ/1-AtRBfbG0ahutjFn0b5XQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Stroke Login' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                          </uix:NClick.Target>
+                          <uix:NClick.VerifyOptions>
+                            <uix:VerifyExecutionOptions Mode="Appears">
+                              <uix:VerifyExecutionOptions.Retry>
+                                <InArgument x:TypeArguments="x:Boolean" />
+                              </uix:VerifyExecutionOptions.Retry>
+                              <uix:VerifyExecutionOptions.Target>
+                                <uix:TargetAnchorable BrowserURL="mamatjanlab.com/stroke_form" ContentHash="pI7GTqfI1UeKUct6uEo22w" DesignTimeRectangle="373, 572, 132, 32" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='LABEL' /&gt;" Guid="f21ee115-c8d0-4ae7-96bc-38f5999f7831" InformativeScreenshot="46d90b682c323295ee05cc63b9c63613.jpg" Reference="mSNgj_GecEu9zh6FUuGNlQ/JloKAAgqR0CwepSgW43Zgw" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Stroke Upload' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                              </uix:VerifyExecutionOptions.Target>
+                              <uix:VerifyExecutionOptions.Timeout>
+                                <InArgument x:TypeArguments="x:Double" />
+                              </uix:VerifyExecutionOptions.Timeout>
+                            </uix:VerifyExecutionOptions>
+                          </uix:NClick.VerifyOptions>
+                        </uix:NClick>
+                      </Sequence>
+                    </Sequence>
+                  </If.Else>
+                </If>
+                <Sequence DisplayName="Sequence for entering the Patient information" sap:VirtualizedContainerService.HintSize="720,48" sap2010:WorkflowViewState.IdRef="Sequence_14">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                      <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'Patient Name'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,245.6" sap2010:WorkflowViewState.IdRef="NTypeInto_10" InteractionMode="DebuggerApi" ScopeIdentifier="374e21dc-bf4e-42e2-988e-72a2ccce71aa" Version="V5">
+                    <uix:NTypeInto.Target>
+                      <uix:TargetAnchorable BrowserURL="mamatjanlab.com/stroke_form" ContentHash="YFXzUVOFmUaJtBehd9xtSQ" DesignTimeRectangle="541, 493, 408, 52" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzyAccuracy="0.89" FuzzySelectorArgument="&lt;webctrl id='PID' matching:id='fuzzy' fuzzylevel:id='0.0' tag='INPUT' type='text' class='form-control' matching:class='fuzzy' fuzzylevel:class='0.0' placeholder='Enter your name' aaname='Patient Name' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="007a3ae4-6242-42e6-b3b1-d7d8c36774ac" InformativeScreenshot="88b441ce2cb4b07be1cbe8ec817435ce.jpg" Reference="mSNgj_GecEu9zh6FUuGNlQ/e-aERzD3Jk2sm0Tli5eJLg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Stroke Upload' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+                        <uix:TargetAnchorable.Anchors>
+                          <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                            <uix:Target DesignTimeRectangle="492, 493, 50, 52" ElementType="Container" FullSelectorArgument="&lt;webctrl class='input-group-text' tag='SPAN' /&gt;" Guid="a8acd810-6ff1-4482-a90b-b230f4436f87" SearchSteps="Selector" />
+                          </scg:List>
+                        </uix:TargetAnchorable.Anchors>
+                      </uix:TargetAnchorable>
+                    </uix:NTypeInto.Target>
+                    <uix:NTypeInto.Text>
+                      <InArgument x:TypeArguments="x:String">
+                        <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_28">PatientName</CSharpValue>
+                      </InArgument>
+                    </uix:NTypeInto.Text>
+                    <uix:NTypeInto.VerifyOptions>
+                      <uix:VerifyExecutionTypeIntoOptions Mode="Appears">
+                        <uix:VerifyExecutionTypeIntoOptions.Retry>
+                          <InArgument x:TypeArguments="x:Boolean" />
+                        </uix:VerifyExecutionTypeIntoOptions.Retry>
+                        <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                          <InArgument x:TypeArguments="x:Double" />
+                        </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                      </uix:VerifyExecutionTypeIntoOptions>
+                    </uix:NTypeInto.VerifyOptions>
+                  </uix:NTypeInto>
+                  <uix:NSelectItem DisplayName="Select Item 'Gender'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,194.4" sap2010:WorkflowViewState.IdRef="NSelectItem_2" ScopeIdentifier="374e21dc-bf4e-42e2-988e-72a2ccce71aa" Version="V5">
+                    <uix:NSelectItem.Item>
+                      <InArgument x:TypeArguments="x:String">
+                        <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_31">Gender</CSharpValue>
+                      </InArgument>
+                    </uix:NSelectItem.Item>
+                    <uix:NSelectItem.Target>
+                      <uix:TargetAnchorable BrowserURL="mamatjanlab.com/stroke_form" ContentHash="DlATVUjfdUynyW7NoBjyXA" DesignTimeRectangle="492, 599, 457, 52" ElementType="DropDown" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl id='gender' tag='SELECT' type='' class='form-select' aaname='Gender' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="d2b583ba-4684-42ed-856c-a74ee8e0f60b" InformativeScreenshot="534aeb8cffc586cebf9358c85320b757.jpg" Reference="mSNgj_GecEu9zh6FUuGNlQ/EJIM2djTtkGPR0e-4nGung" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Stroke Upload' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+                        <uix:TargetAnchorable.Anchors>
+                          <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                            <uix:Target DesignTimeRectangle="492, 565, 58, 26" ElementType="Text" FuzzyAccuracy="0.69" FuzzySelectorArgument="&lt;webctrl aaname='Gender' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' tag='LABEL' type='' class='form-label' matching:class='fuzzy' fuzzylevel:class='0.0' for='gender' innertext='Gender' check:innerText='Gender' /&gt;" Guid="1e9dbf72-1097-49b9-82a5-e91014a6fb45" SearchSteps="FuzzySelector" />
+                          </scg:List>
+                        </uix:TargetAnchorable.Anchors>
+                      </uix:TargetAnchorable>
+                    </uix:NSelectItem.Target>
+                  </uix:NSelectItem>
+                  <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'Systolic BP'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,245.6" sap2010:WorkflowViewState.IdRef="NTypeInto_12" InteractionMode="DebuggerApi" ScopeIdentifier="374e21dc-bf4e-42e2-988e-72a2ccce71aa" Version="V5">
+                    <uix:NTypeInto.Target>
+                      <uix:TargetAnchorable BrowserURL="mamatjanlab.com/stroke_form" ContentHash="XCQJLmhRTECpLfAiJeJT6w" DesignTimeRectangle="539, 730, 410, 52" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl id='systolic' tag='INPUT' type='text' class='form-control' placeholder='Enter your systolic blood pressure' aaname='                                 Systolic BP                             ' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="df565631-78bb-42fa-9997-b97a48ef51c0" InformativeScreenshot="540ab036d28730817488bc5cac9fccd6.jpg" Reference="mSNgj_GecEu9zh6FUuGNlQ/iQPtnO9ZaEqgpLZGLqvTQQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Stroke Upload' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+                        <uix:TargetAnchorable.Anchors>
+                          <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                            <uix:Target DesignTimeRectangle="492, 696, 88, 26" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='                                 Systolic BP                             ' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' tag='LABEL' type='' class='form-label' matching:class='fuzzy' fuzzylevel:class='0.0' innertext='                                 Systolic BP                             ' check:innerText='Systolic BP' /&gt;" Guid="f1fcb0e5-cf61-4914-b468-dad262d6a968" SearchSteps="FuzzySelector" />
+                          </scg:List>
+                        </uix:TargetAnchorable.Anchors>
+                      </uix:TargetAnchorable>
+                    </uix:NTypeInto.Target>
+                    <uix:NTypeInto.Text>
+                      <InArgument x:TypeArguments="x:String">
+                        <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_33">Systolic_BP</CSharpValue>
+                      </InArgument>
+                    </uix:NTypeInto.Text>
+                    <uix:NTypeInto.VerifyOptions>
+                      <uix:VerifyExecutionTypeIntoOptions Mode="Appears">
+                        <uix:VerifyExecutionTypeIntoOptions.Retry>
+                          <InArgument x:TypeArguments="x:Boolean" />
+                        </uix:VerifyExecutionTypeIntoOptions.Retry>
+                        <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                          <InArgument x:TypeArguments="x:Double" />
+                        </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                      </uix:VerifyExecutionTypeIntoOptions>
+                    </uix:NTypeInto.VerifyOptions>
+                  </uix:NTypeInto>
+                  <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'Glucose'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,245.6" sap2010:WorkflowViewState.IdRef="NTypeInto_13" InteractionMode="DebuggerApi" ScopeIdentifier="374e21dc-bf4e-42e2-988e-72a2ccce71aa" Version="V5">
+                    <uix:NTypeInto.Target>
+                      <uix:TargetAnchorable BrowserURL="mamatjanlab.com/stroke_form" ContentHash="k0dTZ2nsqkKu9J1GnH_Bsg" DesignTimeRectangle="492, 836, 457, 52" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl id='glucose' tag='INPUT' type='text' class='form-control' placeholder='Enter your glucose level' aaname='                                 Glucose                             ' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="b833275d-d706-449b-97f8-604037bb0122" InformativeScreenshot="e2c4c75b1107602fa55b263a5618874e.jpg" IsResponsive="True" Reference="mSNgj_GecEu9zh6FUuGNlQ/6KsgOA2tOEaEmAq4zWbpWw" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Stroke Upload' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+                        <uix:TargetAnchorable.Anchors>
+                          <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                            <uix:Target DesignTimeRectangle="492, 802, 64, 26" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='                                 Glucose                             ' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' tag='LABEL' type='' class='form-label' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Glucose' /&gt;" Guid="c3f3ce9b-3487-438a-be69-0c861657d60e" SearchSteps="FuzzySelector" />
+                          </scg:List>
+                        </uix:TargetAnchorable.Anchors>
+                      </uix:TargetAnchorable>
+                    </uix:NTypeInto.Target>
+                    <uix:NTypeInto.Text>
+                      <InArgument x:TypeArguments="x:String">
+                        <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_37">GlucoseLevel</CSharpValue>
+                      </InArgument>
+                    </uix:NTypeInto.Text>
+                    <uix:NTypeInto.VerifyOptions>
+                      <uix:VerifyExecutionTypeIntoOptions Mode="Appears">
+                        <uix:VerifyExecutionTypeIntoOptions.Retry>
+                          <InArgument x:TypeArguments="x:Boolean" />
+                        </uix:VerifyExecutionTypeIntoOptions.Retry>
+                        <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                          <InArgument x:TypeArguments="x:Double" />
+                        </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                      </uix:VerifyExecutionTypeIntoOptions>
+                    </uix:NTypeInto.VerifyOptions>
+                  </uix:NTypeInto>
+                  <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'BMI'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,245.6" sap2010:WorkflowViewState.IdRef="NTypeInto_14" InteractionMode="DebuggerApi" ScopeIdentifier="374e21dc-bf4e-42e2-988e-72a2ccce71aa" Version="V5">
+                    <uix:NTypeInto.Target>
+                      <uix:TargetAnchorable BrowserURL="mamatjanlab.com/stroke_form" ContentHash="T3_ptI_mbk-DWT4bbmsGeA" DesignTimeRectangle="492, 967, 457, 52" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl id='bmi' matching:id='fuzzy' fuzzylevel:id='0.0' tag='INPUT' type='text' class='form-control' matching:class='fuzzy' fuzzylevel:class='0.0' placeholder='Enter your BMI' aaname='                                 BMI                             ' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="220e5e25-baba-4a45-83d9-e098f177a866" InformativeScreenshot="8342ca3fb51d4776bcfd15c9f56d9ec1.jpg" IsResponsive="True" Reference="mSNgj_GecEu9zh6FUuGNlQ/dsTg_uYgsEqNlmkCcpT46w" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Stroke Upload' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+                        <uix:TargetAnchorable.Anchors>
+                          <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                            <uix:Target DesignTimeRectangle="492, 933, 30, 26" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='                                 BMI                             ' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' tag='LABEL' type='' class='form-label' matching:class='fuzzy' fuzzylevel:class='0.0' data-bs-original-title='Below 18.5: underweight&amp;lt;br&amp;gt;18.5 to 24.9: healthy weight range&amp;lt;br&amp;gt;25 to 29.9: overweight range&amp;lt;br&amp;gt;Above 30: obese range' check:innerText='BMI' /&gt;" Guid="450bf259-c8e4-41f4-b257-d92825286ac5" SearchSteps="FuzzySelector" />
+                          </scg:List>
+                        </uix:TargetAnchorable.Anchors>
+                      </uix:TargetAnchorable>
+                    </uix:NTypeInto.Target>
+                    <uix:NTypeInto.Text>
+                      <InArgument x:TypeArguments="x:String">
+                        <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_39">BMI</CSharpValue>
+                      </InArgument>
+                    </uix:NTypeInto.Text>
+                    <uix:NTypeInto.VerifyOptions>
+                      <uix:VerifyExecutionTypeIntoOptions Mode="Appears">
+                        <uix:VerifyExecutionTypeIntoOptions.Retry>
+                          <InArgument x:TypeArguments="x:Boolean" />
+                        </uix:VerifyExecutionTypeIntoOptions.Retry>
+                        <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                          <InArgument x:TypeArguments="x:Double" />
+                        </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                      </uix:VerifyExecutionTypeIntoOptions>
+                    </uix:NTypeInto.VerifyOptions>
+                  </uix:NTypeInto>
+                  <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'Age'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,245.6" sap2010:WorkflowViewState.IdRef="NTypeInto_15" InteractionMode="DebuggerApi" ScopeIdentifier="374e21dc-bf4e-42e2-988e-72a2ccce71aa" Version="V5">
+                    <uix:NTypeInto.Target>
+                      <uix:TargetAnchorable BrowserURL="mamatjanlab.com/stroke_form" ContentHash="-yWm434480WGc0V1Lmn9rw" DesignTimeRectangle="973, 493, 457, 52" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl id='age' tag='INPUT' type='text' class='form-control' placeholder='Enter your age in years' aaname='Age' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="445d6012-821a-472e-98b3-001b5f817226" InformativeScreenshot="43b34864efdfafb36e74676b7eaf0cc3.jpg" IsResponsive="True" Reference="mSNgj_GecEu9zh6FUuGNlQ/ZLcM31_sP0S3cqaqWksMEg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Stroke Upload' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+                        <uix:TargetAnchorable.Anchors>
+                          <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                            <uix:Target DesignTimeRectangle="973, 460, 31, 25" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='Age' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' tag='LABEL' type='' class='form-label' matching:class='fuzzy' fuzzylevel:class='0.0' innertext='Age' check:innerText='Age' /&gt;" Guid="a3db0f8a-3d38-4470-bfb9-dc040683f517" SearchSteps="FuzzySelector" />
+                          </scg:List>
+                        </uix:TargetAnchorable.Anchors>
+                      </uix:TargetAnchorable>
+                    </uix:NTypeInto.Target>
+                    <uix:NTypeInto.Text>
+                      <InArgument x:TypeArguments="x:String">
+                        <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_41">Age</CSharpValue>
+                      </InArgument>
+                    </uix:NTypeInto.Text>
+                    <uix:NTypeInto.VerifyOptions>
+                      <uix:VerifyExecutionTypeIntoOptions Mode="Appears">
+                        <uix:VerifyExecutionTypeIntoOptions.Retry>
+                          <InArgument x:TypeArguments="x:Boolean" />
+                        </uix:VerifyExecutionTypeIntoOptions.Retry>
+                        <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                          <InArgument x:TypeArguments="x:Double" />
+                        </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                      </uix:VerifyExecutionTypeIntoOptions>
+                    </uix:NTypeInto.VerifyOptions>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </uix:NTypeInto>
+                  <uix:NSelectItem DisplayName="Select Item 'MRS'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,194.4" sap2010:WorkflowViewState.IdRef="NSelectItem_3" ScopeIdentifier="374e21dc-bf4e-42e2-988e-72a2ccce71aa" Version="V5">
+                    <uix:NSelectItem.Item>
+                      <InArgument x:TypeArguments="x:String">
+                        <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_43">MRS</CSharpValue>
+                      </InArgument>
+                    </uix:NSelectItem.Item>
+                    <uix:NSelectItem.Target>
+                      <uix:TargetAnchorable BrowserURL="mamatjanlab.com/stroke_form" ContentHash="8eLzp9m0tk-13oVaB0ZvlA" DesignTimeRectangle="973, 599, 457, 52" ElementType="DropDown" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl id='mrs' tag='SELECT' type='' class='form-select' aaname='                                 MRS                             ' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="fd91136f-7962-4dc2-823e-8b8d666027b0" InformativeScreenshot="0e3c5f9b4d6516ed51643652a3b0235f.jpg" Reference="mSNgj_GecEu9zh6FUuGNlQ/Dl6-z0t0UkiKnEPx-VQukw" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Stroke Upload' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+                        <uix:TargetAnchorable.Anchors>
+                          <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                            <uix:Target DesignTimeRectangle="973, 565, 36, 26" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='                                 MRS                             ' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' tag='LABEL' type='' class='form-label' matching:class='fuzzy' fuzzylevel:class='0.0' visibleinnertext='MRS' check:innerText='MRS' /&gt;" Guid="646abc29-c4f8-493c-bd52-4140c8fc1b18" SearchSteps="FuzzySelector" />
+                          </scg:List>
+                        </uix:TargetAnchorable.Anchors>
+                      </uix:TargetAnchorable>
+                    </uix:NSelectItem.Target>
+                  </uix:NSelectItem>
+                  <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'Diastolic BP'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,245.6" sap2010:WorkflowViewState.IdRef="NTypeInto_17" InteractionMode="DebuggerApi" ScopeIdentifier="374e21dc-bf4e-42e2-988e-72a2ccce71aa" Version="V5">
+                    <uix:NTypeInto.Target>
+                      <uix:TargetAnchorable BrowserURL="mamatjanlab.com/stroke_form" ContentHash="RKYxWkeaCkGxNjL7wkAN-w" DesignTimeRectangle="1020, 730, 410, 52" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl id='distolic' matching:id='fuzzy' fuzzylevel:id='0.0' tag='INPUT' type='text' class='form-control' matching:class='fuzzy' fuzzylevel:class='0.0' placeholder='Enter your diastolic blood pressure' aaname='                                 Diastolic BP                             ' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="fa4dc251-d9a5-4db5-935f-5a41dfad4d6e" InformativeScreenshot="755161d80ca92cd92edd6b1aca9167a9.jpg" Reference="mSNgj_GecEu9zh6FUuGNlQ/FDOcfAngPkGYMMRQ5Vwhtg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Stroke Upload' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+                        <uix:TargetAnchorable.Anchors>
+                          <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                            <uix:Target DesignTimeRectangle="973, 696, 93, 26" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='                                 Diastolic BP                             ' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' tag='LABEL' type='' class='form-label' matching:class='fuzzy' fuzzylevel:class='0.0' innertext='                                 Diastolic BP                             ' check:innerText='Diastolic BP' /&gt;" Guid="da9580e9-d665-4749-94b4-60347a5d72f6" SearchSteps="FuzzySelector" />
+                          </scg:List>
+                        </uix:TargetAnchorable.Anchors>
+                      </uix:TargetAnchorable>
+                    </uix:NTypeInto.Target>
+                    <uix:NTypeInto.Text>
+                      <InArgument x:TypeArguments="x:String">
+                        <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_45">DiastolicBP</CSharpValue>
+                      </InArgument>
+                    </uix:NTypeInto.Text>
+                    <uix:NTypeInto.VerifyOptions>
+                      <uix:VerifyExecutionTypeIntoOptions Mode="Appears">
+                        <uix:VerifyExecutionTypeIntoOptions.Retry>
+                          <InArgument x:TypeArguments="x:Boolean" />
+                        </uix:VerifyExecutionTypeIntoOptions.Retry>
+                        <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                          <InArgument x:TypeArguments="x:Double" />
+                        </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                      </uix:VerifyExecutionTypeIntoOptions>
+                    </uix:NTypeInto.VerifyOptions>
+                  </uix:NTypeInto>
+                  <uix:NSelectItem DisplayName="Select Item 'Smoking'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,194.4" sap2010:WorkflowViewState.IdRef="NSelectItem_4" ScopeIdentifier="374e21dc-bf4e-42e2-988e-72a2ccce71aa" Version="V5">
+                    <uix:NSelectItem.Item>
+                      <InArgument x:TypeArguments="x:String">
+                        <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_47">Smoking</CSharpValue>
+                      </InArgument>
+                    </uix:NSelectItem.Item>
+                    <uix:NSelectItem.Items>
+                      <scg:List x:TypeArguments="x:String" Capacity="2">
+                        <x:String>Yes</x:String>
+                        <x:String>No</x:String>
+                      </scg:List>
+                    </uix:NSelectItem.Items>
+                    <uix:NSelectItem.Target>
+                      <uix:TargetAnchorable BrowserURL="mamatjanlab.com/stroke_form" ContentHash="O46q03JwiUWIZj1-DbyYpQ" DesignTimeRectangle="973, 836, 457, 52" ElementType="DropDown" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl id='smoking' tag='SELECT' type='' class='form-select' aaname='Smoking' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="9a5d222d-2273-4aac-8a32-4ddd319d98ab" InformativeScreenshot="b9ff80b866895a3c24b653cd6387af0e.jpg" Reference="mSNgj_GecEu9zh6FUuGNlQ/3_Vvuc1FUkOXw4l83WkovA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Stroke Upload' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+                        <uix:TargetAnchorable.Anchors>
+                          <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                            <uix:Target DesignTimeRectangle="973, 802, 69, 26" ElementType="Text" FuzzyAccuracy="0.71" FuzzySelectorArgument="&lt;webctrl aaname='Smoking' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' tag='LABEL' type='' class='form-label' matching:class='fuzzy' fuzzylevel:class='0.0' for='smoking' innertext='Smoking' check:innerText='Smoking' /&gt;" Guid="f5467f0a-94e7-40f4-816b-d06df4e1521b" SearchSteps="FuzzySelector" />
+                          </scg:List>
+                        </uix:TargetAnchorable.Anchors>
+                      </uix:TargetAnchorable>
+                    </uix:NSelectItem.Target>
+                  </uix:NSelectItem>
+                  <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'Cholesterol'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,245.6" sap2010:WorkflowViewState.IdRef="NTypeInto_18" InteractionMode="DebuggerApi" ScopeIdentifier="374e21dc-bf4e-42e2-988e-72a2ccce71aa" Version="V5">
+                    <uix:NTypeInto.Target>
+                      <uix:TargetAnchorable BrowserURL="mamatjanlab.com/stroke_form" ContentHash="QWitI_VIwECOXx9Dk8bjWw" DesignTimeRectangle="973, 967, 457, 52" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl id='cholestrol' tag='INPUT' type='text' class='form-control' placeholder='Enter your cholesterol level' aaname='                                 Cholesterol                             ' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="644ebebb-5e29-4af9-a1bc-9c3d1179b559" InformativeScreenshot="25605cc0d9b915fff59d61dd7b2c452c.jpg" IsResponsive="True" Reference="mSNgj_GecEu9zh6FUuGNlQ/N4rceokjr0-PnzTsY2mC-w" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Stroke Upload' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+                        <uix:TargetAnchorable.Anchors>
+                          <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                            <uix:Target DesignTimeRectangle="973, 933, 91, 26" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='                                 Cholesterol                             ' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' tag='LABEL' type='' class='form-label' matching:class='fuzzy' fuzzylevel:class='0.0' data-bs-original-title='Total cholesterol: less than 170 mg/dL&amp;lt;br&amp;gt;Non-HDL cholesterol: less than 120 mg/dL&amp;lt;br&amp;gt;LDL cholesterol: less than 100 mg/dL&amp;lt;br&amp;gt;HDL cholesterol: more than 45 mg/dL' check:innerText='Cholesterol' /&gt;" Guid="d611cd92-afc7-4f08-86e8-ad8536a0caa1" SearchSteps="FuzzySelector" />
+                          </scg:List>
+                        </uix:TargetAnchorable.Anchors>
+                      </uix:TargetAnchorable>
+                    </uix:NTypeInto.Target>
+                    <uix:NTypeInto.Text>
+                      <InArgument x:TypeArguments="x:String">
+                        <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_48">Cholesterol</CSharpValue>
+                      </InArgument>
+                    </uix:NTypeInto.Text>
+                    <uix:NTypeInto.VerifyOptions>
+                      <uix:VerifyExecutionTypeIntoOptions Mode="Appears">
+                        <uix:VerifyExecutionTypeIntoOptions.Retry>
+                          <InArgument x:TypeArguments="x:Boolean" />
+                        </uix:VerifyExecutionTypeIntoOptions.Retry>
+                        <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                          <InArgument x:TypeArguments="x:Double" />
+                        </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                      </uix:VerifyExecutionTypeIntoOptions>
+                    </uix:NTypeInto.VerifyOptions>
+                  </uix:NTypeInto>
+                  <uix:NMouseScroll KeyModifiers="{x:Null}" Direction="Down" DisplayName="Mouse Scroll" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,314.4" sap2010:WorkflowViewState.IdRef="NMouseScroll_1" InteractionMode="HardwareEvents" MovementUnits="8" ScopeIdentifier="374e21dc-bf4e-42e2-988e-72a2ccce71aa" Version="V5">
+                    <uix:NMouseScroll.SearchedElement>
+                      <uix:SearchedElement>
+                        <uix:SearchedElement.InUiElement>
+                          <InArgument x:TypeArguments="ui:UiElement" />
+                        </uix:SearchedElement.InUiElement>
+                        <uix:SearchedElement.OutUiElement>
+                          <OutArgument x:TypeArguments="ui:UiElement" />
+                        </uix:SearchedElement.OutUiElement>
+                        <uix:SearchedElement.Target>
+                          <uix:TargetAnchorable BrowserURL="mamatjanlab.com/stroke_form" ContentHash="2xrrchuTe0umZKGvItxVcQ" DesignTimeRectangle="973, 967, 457, 52" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl id='cholestrol' tag='INPUT' type='text' class='form-control' placeholder='Enter your cholesterol level' aaname='                                 Cholesterol                             ' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="89dc36c2-a76f-4ed3-adda-5eb27d5eece6" InformativeScreenshot="25605cc0d9b915fff59d61dd7b2c452c.jpg" IsResponsive="True" Reference="mSNgj_GecEu9zh6FUuGNlQ/z1f8B5xpI0-pzu3VwoiL2A" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Stroke Upload' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+                            <uix:TargetAnchorable.Anchors>
+                              <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                                <uix:Target DesignTimeRectangle="973, 933, 91, 26" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='                                 Cholesterol                             ' tag='LABEL' type='' class='form-label' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Cholesterol' /&gt;" Guid="b7369203-802a-481d-8a37-3541203656fb" SearchSteps="FuzzySelector" />
+                              </scg:List>
+                            </uix:TargetAnchorable.Anchors>
+                          </uix:TargetAnchorable>
+                        </uix:SearchedElement.Target>
+                        <uix:SearchedElement.Timeout>
+                          <InArgument x:TypeArguments="x:Double" />
+                        </uix:SearchedElement.Timeout>
+                      </uix:SearchedElement>
+                    </uix:NMouseScroll.SearchedElement>
+                  </uix:NMouseScroll>
+                  <uix:NSelectItem DisplayName="Select Item 'TOS'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,194.4" sap2010:WorkflowViewState.IdRef="NSelectItem_5" ScopeIdentifier="374e21dc-bf4e-42e2-988e-72a2ccce71aa" Version="V5">
+                    <uix:NSelectItem.Item>
+                      <InArgument x:TypeArguments="x:String">
+                        <CSharpValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="CSharpValue`1_51">TOS</CSharpValue>
+                      </InArgument>
+                    </uix:NSelectItem.Item>
+                    <uix:NSelectItem.Target>
+                      <uix:TargetAnchorable BrowserURL="mamatjanlab.com/stroke_form" ContentHash="25N8mCiGpkKIuxJFCOZi4Q" DesignTimeRectangle="492, 777, 457, 52" ElementType="DropDown" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl id='tos' tag='SELECT' type='' class='form-select' aaname='                                 TOS                             ' matching:id='fuzzy' fuzzylevel:id='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="822c585e-7044-4831-a902-fc32ad605868" InformativeScreenshot="79d79e453ac407d684bc0a94a6b8a02d.jpg" Reference="mSNgj_GecEu9zh6FUuGNlQ/T5i53ClGMUSQgQM6I5uVAw" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Stroke Upload' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+                        <uix:TargetAnchorable.Anchors>
+                          <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                            <uix:Target DesignTimeRectangle="492, 744, 33, 25" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='                                 TOS                             ' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' tag='LABEL' type='' class='form-label' matching:class='fuzzy' fuzzylevel:class='0.0' css-selector='body&amp;gt;main&amp;gt;div&amp;gt;div&amp;gt;form&amp;gt;div&amp;gt;div&amp;gt;label' data-bs-original-title='Subcategorized as arterial, venous, or neurologic' innertext='                                 TOS                             ' check:innerText='TOS' /&gt;" Guid="91b93586-e1a7-4533-b8b8-bbe8b9d8f84f" SearchSteps="FuzzySelector" />
+                          </scg:List>
+                        </uix:TargetAnchorable.Anchors>
+                      </uix:TargetAnchorable>
+                    </uix:NSelectItem.Target>
+                  </uix:NSelectItem>
+                  <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Generate'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,265.6" sap2010:WorkflowViewState.IdRef="NClick_15" InteractionMode="DebuggerApi" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="374e21dc-bf4e-42e2-988e-72a2ccce71aa" Version="V5">
+                    <uix:NClick.Target>
+                      <uix:TargetAnchorable BrowserURL="mamatjanlab.com/stroke_form" ContentHash="VPHjwcHelUaua2Fa0dwyGA" DesignTimeRectangle="851, 804, 220, 56" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='BUTTON' aaname='                             Generate                         ' innertext='                             Generate                         ' type='submit' /&gt;" Guid="6594c532-37b5-4c29-a7e2-66162c641cdf" InformativeScreenshot="4aac7932598fe6037b3c0da1f332977b.jpg" Reference="mSNgj_GecEu9zh6FUuGNlQ/gz1FWY_yJkCnckpdgSSK0w" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Stroke Upload' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                    </uix:NClick.Target>
+                    <uix:NClick.VerifyOptions>
+                      <uix:VerifyExecutionOptions Mode="Appears">
+                        <uix:VerifyExecutionOptions.Target>
+                          <uix:TargetAnchorable BrowserURL="mamatjanlab.com/stroke_result" ContentHash="UTS5eotLGUyJdTsPORnhDw" DesignTimeRectangle="392, 326, 1138, 53" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='H1' /&gt;" Guid="f3c13cb5-1d28-4f8f-8e11-b9a30e6d18ba" InformativeScreenshot="d28dbe82b967ea836f87bb112716f1df.jpg" Reference="mSNgj_GecEu9zh6FUuGNlQ/LwTNgoxWZ0WC3Nxy9JBhEg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Stroke Result' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                        </uix:VerifyExecutionOptions.Target>
+                        <uix:VerifyExecutionOptions.Timeout>
+                          <InArgument x:TypeArguments="x:Double" />
+                        </uix:VerifyExecutionOptions.Timeout>
+                      </uix:VerifyExecutionOptions>
+                    </uix:NClick.VerifyOptions>
+                  </uix:NClick>
+                  <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Stroke Risk Recommender…'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,193.6" sap2010:WorkflowViewState.IdRef="NClick_16" InteractionMode="Simulate" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="374e21dc-bf4e-42e2-988e-72a2ccce71aa" Version="V5">
+                    <uix:NClick.Target>
+                      <uix:TargetAnchorable BrowserURL="mamatjanlab.com/stroke_result" ContentHash="XB2Ou88hHkWPZLGzRlWyXw" DesignTimeRectangle="244, 120, 398, 48" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='Stroke Risk Recommender System' tag='A' innertext='Stroke Risk Recommender System' /&gt;" Guid="84f77090-cb9d-41d7-8cf0-7dabb8a081c4" InformativeScreenshot="68a10df623053f677ce1fa43ec58d14b.jpg" Reference="mSNgj_GecEu9zh6FUuGNlQ/mbI6KIoEckmrIhbnJOJ3vw" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Stroke Result' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                    </uix:NClick.Target>
+                  </uix:NClick>
+                  <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Log Out'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="616,265.6" sap2010:WorkflowViewState.IdRef="NClick_17" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="374e21dc-bf4e-42e2-988e-72a2ccce71aa" Version="V5">
+                    <uix:NClick.Target>
+                      <uix:TargetAnchorable BrowserURL="mamatjanlab.com/stroke" ContentHash="wi0-ocNNt0yNGQmCeYJbuQ" DesignTimeRectangle="1739, 115, 142, 58" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aria-role='button' class='btn' tag='A' /&gt;" Guid="bd9b04b7-ee2e-4c07-91cf-9204dd8a741f" InformativeScreenshot="0eb242ae859245fc2263074cf9f1d3d8.jpg" Reference="mSNgj_GecEu9zh6FUuGNlQ/frE35bMEkU6HzP3GAo5wVQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Stroke Home Page' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                    </uix:NClick.Target>
+                    <uix:NClick.VerifyOptions>
+                      <uix:VerifyExecutionOptions Mode="Appears">
+                        <uix:VerifyExecutionOptions.Target>
+                          <uix:TargetAnchorable BrowserURL="mamatjanlab.com/stroke" ContentHash="GbeAvsfu0kiqj3o5uPYsVg" DesignTimeRectangle="1739, 115, 142, 58" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='                     Sign Up                 ' aria-role='button' tag='A' innertext='                     Sign Up                 ' visibleinnertext='Sign Up' /&gt;" Guid="4df56804-d824-4456-aebc-fb04e6a3ffa1" InformativeScreenshot="41f224d68168d33a6f641eeaa1ad87a4.jpg" Reference="mSNgj_GecEu9zh6FUuGNlQ/bGIo9zc6mkyH0nySRg-C3g" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Stroke Home Page' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                        </uix:VerifyExecutionOptions.Target>
+                        <uix:VerifyExecutionOptions.Timeout>
+                          <InArgument x:TypeArguments="x:Double" />
+                        </uix:VerifyExecutionOptions.Timeout>
+                      </uix:VerifyExecutionOptions>
+                    </uix:NClick.VerifyOptions>
+                  </uix:NClick>
+                  <uix:NNavigateBrowser Action="CloseTab" DisplayName="Navigate Browser - Close Tab" sap:VirtualizedContainerService.HintSize="616,112.8" sap2010:WorkflowViewState.IdRef="NNavigateBrowser_1" ScopeIdentifier="374e21dc-bf4e-42e2-988e-72a2ccce71aa" Version="V5" />
+                </Sequence>
+              </Sequence>
+            </Sequence>
+          </ActivityAction>
+        </uix:NApplicationCard.Body>
+        <uix:NApplicationCard.CloseMode>
+          <InArgument x:TypeArguments="uix:NAppCloseMode">
+            <CSharpValue x:TypeArguments="uix:NAppCloseMode" sap2010:WorkflowViewState.IdRef="CSharpValue`1_2">UiPath.UIAutomationNext.Enums.NAppCloseMode.Never</CSharpValue>
+          </InArgument>
+        </uix:NApplicationCard.CloseMode>
+        <uix:NApplicationCard.OCREngine>
+          <ActivityFunc x:TypeArguments="sd:Image, scg:IEnumerable(scg:KeyValuePair(sd1:Rectangle, x:String))">
+            <ActivityFunc.Argument>
+              <DelegateInArgument x:TypeArguments="sd:Image" Name="Image" />
+            </ActivityFunc.Argument>
+          </ActivityFunc>
+        </uix:NApplicationCard.OCREngine>
+        <uix:NApplicationCard.OpenMode>
+          <InArgument x:TypeArguments="uix:NAppOpenMode">
+            <CSharpValue x:TypeArguments="uix:NAppOpenMode" sap2010:WorkflowViewState.IdRef="CSharpValue`1_1">UiPath.UIAutomationNext.Enums.NAppOpenMode.IfNotOpen</CSharpValue>
+          </InArgument>
+        </uix:NApplicationCard.OpenMode>
+        <uix:NApplicationCard.TargetApp>
+          <uix:TargetApp Area="-9, -9, 1938, 1038" BrowserType="Chrome" ContentHash="HeGLqV9iWE6m5lmURTRBGA" IconBase64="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" InformativeScreenshot="3bc0e6d8bef17e1c0ceae20a36a48ff2.jpg" Reference="mSNgj_GecEu9zh6FUuGNlQ/T_hElVQETU2Z2LF2ruXJMw" Selector="&lt;html app='chrome.exe' title='Stroke Home Page' /&gt;" Url="https://www.mamatjanlab.com/stroke/" Version="V3">
+            <uix:TargetApp.SapInfo>
+              <uix:SAPElementInfo IsSapSubsystem="False" WebAutomationFramework="Default" />
+            </uix:TargetApp.SapInfo>
+          </uix:TargetApp>
+        </uix:NApplicationCard.TargetApp>
+        <sap:WorkflowViewStateService.ViewState>
+          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            <x:Boolean x:Key="IsPinned">False</x:Boolean>
+          </scg:Dictionary>
+        </sap:WorkflowViewStateService.ViewState>
+      </uix:NApplicationCard>
+    </Sequence>
+  </Sequence>
+</Activity>

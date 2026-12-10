@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Click 'Register Account'",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "SzmeKmI0FEqrZTRqVKdO7Q",
+  "Reference": "mSNgj_GecEu9zh6FUuGNlQ/SzmeKmI0FEqrZTRqVKdO7Q",
+  "ParentRef": "mSNgj_GecEu9zh6FUuGNlQ/cem5DpRLc0icj__M_kL7yg",
+  "Created": "2026-12-09T01:11:30.6776759Z",
+  "Updated": "2026-12-09T01:11:30.6776759Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

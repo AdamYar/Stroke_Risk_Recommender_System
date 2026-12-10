@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="f4xT8UdQJka9gQzoANmPxQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="mamatjanlab.com/stroke_form" DesignTimeRectangle="492, 967, 457, 52" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl id='bmi' matching:id='fuzzy' fuzzylevel:id='0.0' tag='INPUT' type='text' class='form-control' matching:class='fuzzy' fuzzylevel:class='0.0' placeholder='Enter your BMI' aaname='                                 BMI                             ' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="0ac84d29-379c-4a85-b743-f2a60237308f" IsResponsive="True" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Stroke Upload' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="492, 933, 30, 26" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname='                                 BMI                             ' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' tag='LABEL' type='' class='form-label' matching:class='fuzzy' fuzzylevel:class='0.0' data-bs-original-title='Below 18.5: underweight&amp;lt;br&amp;gt;18.5 to 24.9: healthy weight range&amp;lt;br&amp;gt;25 to 29.9: overweight range&amp;lt;br&amp;gt;Above 30: obese range' check:innerText='BMI' /&gt;" Guid="871ae733-684a-4203-b1d2-67a231526e36" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="8342ca3fb51d4776bcfd15c9f56d9ec1.jpg" xmlns="">0N6B_j3Ks4EuYwRgryIRUWw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

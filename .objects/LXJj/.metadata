@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome Stroke Home Page",
+  "Type": "App",
+  "Id": "LXJjk7rONE2Zq4HCcWoW3Q",
+  "Reference": "mSNgj_GecEu9zh6FUuGNlQ/LXJjk7rONE2Zq4HCcWoW3Q",
+  "Created": "2026-12-08T23:16:39.8382551Z",
+  "Updated": "2026-12-08T23:16:39.8382551Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

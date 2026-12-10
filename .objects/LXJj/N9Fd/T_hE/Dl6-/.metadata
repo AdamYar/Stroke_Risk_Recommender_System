@@ -1,0 +1,14 @@
+﻿{
+  "Name": "MRS",
+  "Type": "Element",
+  "TaxonomyType": "Dropdown",
+  "Id": "Dl6-z0t0UkiKnEPx-VQukw",
+  "Reference": "mSNgj_GecEu9zh6FUuGNlQ/Dl6-z0t0UkiKnEPx-VQukw",
+  "ParentRef": "mSNgj_GecEu9zh6FUuGNlQ/T_hElVQETU2Z2LF2ruXJMw",
+  "Created": "2026-12-09T19:31:14.4078615Z",
+  "Updated": "2026-12-09T19:31:14.4078615Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
